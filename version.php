@@ -24,8 +24,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026081500;
+$plugin->version   = 2026120700;
 $plugin->requires  = 2020061500; // Moodle 3.9+
 $plugin->component = 'enrol_prereq2';
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '1.1.4';
+$plugin->release   = '1.1.5';
+$plugin->supported = [400, 503]; // Moodle 4.0 to 5.3.

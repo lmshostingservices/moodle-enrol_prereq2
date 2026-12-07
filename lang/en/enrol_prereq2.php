@@ -64,3 +64,6 @@ $string['versionrepair_done'] = 'Recorded version corrected from {$a->from} to {
 $string['versionrepair_notneeded'] = 'Nothing to repair — the recorded version already matches the installed files.';
 $string['versionrepair_next'] = 'Now go to Site administration → Notifications and run the upgrade. It will bring the plugin up to the version of the files already installed, and apply anything this site had missed.';
 $string['versionrepair_gotonotifications'] = 'Go to Notifications';
+$string['canntenrol'] = 'You are already enrolled in this course.';
+$string['pluginnotinstalled'] = 'Prerequisite enrolment is not enabled on this site.';
+$string['prerequisitenotmet_generic'] = 'You have not yet completed the prerequisite course for this course.';

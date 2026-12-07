@@ -40,17 +40,17 @@ $manager = has_capability('enrol/prereq2:manage', $context);
 $unenrol = has_capability('enrol/prereq2:unenrol', $context);
 
 if (!$unenrol) {
-    print_error('canntunenrol', 'enrol');
+    throw new moodle_exception('canntunenrol', 'enrol');
 }
 
 if ($instance->enrol !== 'prereq2') {
-    print_error('invalidenrolinstance', 'enrol');
+    throw new moodle_exception('invalidenrolinstance', 'enrol');
 }
 
 $plugin = enrol_get_plugin('prereq2');
 
 if (!$plugin->allow_unenrol($instance) && !$manager) {
-    print_error('canntunenrol', 'enrol');
+    throw new moodle_exception('canntunenrol', 'enrol');
 }
 
 $returnurl = new moodle_url('/user/index.php', array('id' => $course->id));
